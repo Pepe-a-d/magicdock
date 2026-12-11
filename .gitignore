@@ -1,0 +1,5 @@
+.build/
+.build-x86/
+.build-arm/
+dist/
+.DS_Store
